@@ -1,2 +1,4 @@
 aiogram==3.*
 python-dotenv==1.0.0
+!pip install python-telegram-bot
+!pip install aiogram
