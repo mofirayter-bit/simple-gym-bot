@@ -7,7 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1rVxd8MM0XZEhxnUVSynCftjZ5qGzbThf
 """
 
-!pip install python-telegram-bot
 
 import os
 import logging
